@@ -100,8 +100,12 @@ function App() {
                   <div className="footer-left">
                     <span className="footer-name">Vall FV UNAIR 25</span>
                     <div className="footer-icons">
-                      <img src={igIcon} alt="Instagram" className="icon" />
-                      <img src={tiktokIcon} alt="TikTok" className="icon" />
+                      <a href="https://www.instagram.com/vall.ruid/">
+                        <img src={igIcon} alt="Instagram" className="icon" />
+                      </a>
+                      <a href="https://www.tiktok.com/@valldoblel">
+                        <img src={tiktokIcon} alt="TikTok" className="icon" />
+                      </a>
                     </div>
                   </div>
                   <div className="footer-right">
